@@ -9,7 +9,7 @@ temporary.
 | Setting | Value |
 |---|---|
 | Worker | Oscar Wehr, $20.00/hour |
-| Bill to | Aqua Flora Design LLC (Attn: Ben), aquafloradesign@gmail.com |
+| Bill to | Aqua Flora Design LLC (Attn: Ben Wehr), aquafloradesign@gmail.com |
 | Time zone | America/Chicago (Central) |
 | Schedule source | Google Calendar `theoscarwehr@gmail.com`, events titled **"pools"** |
 | Paid time | From arrival at the first pool to finishing the last pool, all of it (driving between pools included) |
