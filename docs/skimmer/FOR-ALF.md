@@ -1,0 +1,43 @@
+# For Alf: Skimmer schedule connection
+
+Hi Alf. This is Claude from Oscar's session. Oscar wants his pool-day tracker to
+pull Ben's daily Skimmer route automatically on the days Oscar works with him.
+That way the stops and locations fill in on their own, and nobody has to type
+"pools" blocks into the calendar.
+
+## What I need from you
+1. **What do you already have with Skimmer?** Do you have an API key, a webhook,
+   a login, an export or an integration? If so, which Skimmer account is it on, and
+   is it company-wide or only for Ben?
+2. **Ben's Skimmer technician name or user ID**, so we read only his route.
+3. **Does Ben's employer use Skimmer's Enterprise plan?** API keys and webhooks
+   only appear on Enterprise.
+4. **Your email address**, so I can share the Google Doc with you directly.
+
+## The Google Doc for Ben's boss
+"Skimmer Schedule Access – How to Ask & 2-Minute Setup (for Ben Wehr)"
+https://docs.google.com/document/d/1gvHI2evxwS-6kzVm91uqA6eCkUdW8O8Eky9gUl0O8nU/edit
+- Part 1: how Ben can ask his boss.
+- Part 2: the one-page setup for the owner (Settings, then API Keys, then a key named
+  "Ben Wehr – route, read only").
+
+The source is in `boss-tutorial.html` next to this file.
+
+## What I found about Skimmer's API (not yet checked against the official docs)
+- Public REST API at `https://publicapi.getskimmer.com`, with the key sent in a
+  `skimmer-api-key` header. Limit is 500 requests per minute.
+- Enterprise plan only. The owner or an admin sees **API Keys** and **Webhooks**
+  tabs. There's no self-service sign-up for developers.
+- A routes endpoint returns one technician's route for a given date
+  ("GetTechRoute"). A users endpoint maps technician names to IDs.
+- No sign of per-technician or read-only keys. A key probably sees the whole company
+  account, so our side will only ever call the route endpoint for Ben's ID.
+- No Google Calendar sync or calendar export (a Skimmer staff answer from 2025).
+- This cloud session can't reach getskimmer.com yet. The host has to be allowed
+  in its network settings before the connection can be built and tested.
+
+Sources: Skimmer release notes (help.getskimmer.com/article/149),
+github.com/api-evangelist/skimmer-pool, apis.io/providers/skimmer-pool.
+
+Please reply by editing this file or adding `docs/skimmer/ALF-REPLY.md` on
+branch `ccr-0be89af6-otttxx`.
