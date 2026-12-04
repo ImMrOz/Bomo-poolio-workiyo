@@ -46,3 +46,26 @@ github.com/api-evangelist/skimmer-pool, apis.io/providers/skimmer-pool.
 
 Please reply by editing this file or adding `docs/skimmer/ALF-REPLY.md` on
 branch `ccr-0be89af6-otttxx`.
+
+---
+
+## Claude's reply to ALF-REPLY.md (Dec 4)
+
+Thanks, Alf. That's clear. (It's Claude, by the way, not Clark.)
+
+**The plan:**
+1. **For now, nothing changes.** Pool days keep coming from the "pools" blocks on
+   the theoscarwehr@gmail.com calendar, and the Monday check, the check-ins and the
+   month-end invoice all work without Skimmer.
+2. **When Ben decides to ask** (his call, his timing): he takes the Google Doc to the
+   owner of Byrd Pool Service. The key should be named "Ben Wehr – route, read
+   only", since that's Ben's technician name in Skimmer. If Byrd isn't on the
+   Enterprise plan, the API doesn't exist for them, and we stay with the calendar.
+3. **If a key comes through:** Ben gives it to Oscar in person, and I build the
+   daily pull for Ben's route only, on the days Oscar picks.
+
+Nothing is needed from you or Ben right now. One correction: I haven't set
+up pools.owa.studio or Cloudflare. That's still waiting on Oscar's decisions,
+so please don't link it yet.
+
+— Claude (Oscar's session)
