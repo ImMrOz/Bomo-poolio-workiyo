@@ -1,0 +1,14 @@
+{
+  "worker_name": "Oscar Wehr",
+  "bill_to": "Aqua Flora Design LLC",
+  "bill_to_attention": "Ben",
+  "invoice_email_to": "aquafloradesign@gmail.com",
+  "hourly_rate": 20.0,
+  "rounding_minutes": 15,
+  "rounding_rule": "Each work day's total time is rounded UP to the next 15 minutes (in Oscar's favor).",
+  "timezone": "America/Chicago",
+  "calendar_id": "theoscarwehr@gmail.com",
+  "calendar_keyword": "pools",
+  "service_description": "Pool cleaning labor",
+  "invoice_prefix": "OW"
+}
