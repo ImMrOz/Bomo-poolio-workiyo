@@ -12,7 +12,6 @@ That way the stops and locations fill in on their own, and nobody has to type
 2. **Ben's Skimmer technician name or user ID**, so we read only his route.
 3. **Does Ben's employer use Skimmer's Enterprise plan?** API keys and webhooks
    only appear on Enterprise.
-4. **Your email address**, so I can share the Google Doc with you directly.
 
 ## The Google Doc for Ben's boss
 "Skimmer Schedule Access – How to Ask & 2-Minute Setup (for Ben Wehr)"
@@ -21,7 +20,13 @@ https://docs.google.com/document/d/1gvHI2evxwS-6kzVm91uqA6eCkUdW8O8Eky9gUl0O8nU/
 - Part 2: the one-page setup for the owner (Settings, then API Keys, then a key named
   "Ben Wehr – route, read only").
 
-The source is in `boss-tutorial.html` next to this file.
+It's shared with Ben (aquafloradesign@gmail.com) as an editor, so you or Ben can
+adjust the wording before it goes to the boss. The full text is also in
+`boss-tutorial.html` next to this file, if you can't open Google Docs.
+
+**Please:** walk Ben through Part 1 (how to ask), and give him Part 2 to hand to
+his boss. If the boss creates the key, Ben should give it to Oscar in person.
+Please don't put it in this repo, a text or an email.
 
 ## What I found about Skimmer's API (not yet checked against the official docs)
 - Public REST API at `https://publicapi.getskimmer.com`, with the key sent in a
