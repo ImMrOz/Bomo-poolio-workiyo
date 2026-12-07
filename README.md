@@ -1,5 +1,8 @@
 # Bomo Poolio Workiyo
 
+> **New: [Bomo](bomo/README.md)** at https://bomo.owa.studio is the shared dashboard for Oscar, Ben and Alf:
+> projects, tasks, notes and one schedule with one-click Google Calendar sync. Alf: see [bomo/API.md](bomo/API.md).
+
 Automatic work check-ins, hours tracking and monthly invoices for **Oscar Wehr**,
 who cleans pools with Ben a couple of days a week at **$20/hour**, billed to
 **Aqua Flora Design LLC**.

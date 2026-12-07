@@ -1,0 +1,16 @@
+{
+  "name": "bomo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build-static.mjs && wrangler dev",
+    "test": "node --test test/*.test.js",
+    "migrate:local": "wrangler d1 migrations apply bomo --local",
+    "migrate:remote": "wrangler d1 migrations apply bomo --remote",
+    "deploy": "node scripts/build-static.mjs && wrangler deploy",
+    "pretest": "node scripts/build-static.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

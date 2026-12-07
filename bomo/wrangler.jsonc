@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bomo",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-10-01",
+  "account_id": "08cba13624d9e23200e6c2850bbd5e69",
+  "workers_dev": false,
+  "routes": [{ "pattern": "bomo.owa.studio", "custom_domain": true }],
+  "d1_databases": [
+    { "binding": "DB", "database_name": "bomo", "database_id": "1edda6f1-3bfc-4c93-b606-c17e6e0110f1", "migrations_dir": "migrations" }
+  ],
+  "triggers": { "crons": ["*/30 * * * *"] },
+  "vars": { "TIMEZONE": "America/Chicago" },
+  "observability": { "enabled": true }
+}
