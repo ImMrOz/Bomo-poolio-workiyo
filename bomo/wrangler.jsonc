@@ -9,7 +9,8 @@
   "d1_databases": [
     { "binding": "DB", "database_name": "bomo", "database_id": "1edda6f1-3bfc-4c93-b606-c17e6e0110f1", "migrations_dir": "migrations" }
   ],
-  "triggers": { "crons": ["*/30 * * * *"] },
+  // Calendar sync cron turned off 2026-12-10: Bomo is inactive and the every-30-min full rewrite of imported events used the account-wide free D1 write limit (100k rows/day), which broke OWA Studio beat grabs.
+  "triggers": { "crons": [] },
   "vars": { "TIMEZONE": "America/Chicago" },
   "observability": { "enabled": true }
 }

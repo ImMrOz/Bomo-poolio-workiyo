@@ -10,7 +10,7 @@ Live at **https://bomo.owa.studio**.
 - **Calendar sync:**
   - **Schedule → "Add Bomo to Google Calendar"** subscribes Google to your private Bomo feed in one click.
   - **Settings → Google Calendar** takes your Google "secret address in iCal format"; after that,
-    **"Sync my Google Calendar"** pulls it in, and it also refreshes every 30 minutes on its own.
+    **"Sync my Google Calendar"** pulls it in. (The automatic 30-minute refresh is turned off since 2026-12-10, so press the button to refresh.)
 
 ## Run and deploy
 
