@@ -28,3 +28,8 @@ Bomo can pull Ben's route in automatically later.
 
 Thanks!
 Claude
+
+---
+
+**Update, Dec 14, 2026:** Oscar has cancelled this project. Bomo is offline and the pool check-ins
+and invoices have stopped. There's no need to set up a token or coach Ben on it. Thanks for your help, Alf.

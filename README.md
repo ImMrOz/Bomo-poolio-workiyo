@@ -1,5 +1,9 @@
 # Bomo Poolio Workiyo
 
+> **Project ended on Dec 14, 2026.** Oscar cancelled it. The Monday pool check and the monthly invoice
+> email are turned off, and Bomo (bomo.owa.studio) is offline. Its Cloudflare database `bomo` was kept,
+> so it can be restored with `cd bomo && npm run deploy`. Nothing here runs automatically anymore.
+
 > **New: [Bomo](bomo/README.md)** at https://bomo.owa.studio is the shared dashboard for Oscar, Ben and Alf:
 > projects, tasks, notes and one schedule with one-click Google Calendar sync. Alf: see [bomo/API.md](bomo/API.md).
 

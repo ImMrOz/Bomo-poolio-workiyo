@@ -1,5 +1,9 @@
 # Bomo
 
+> **Project ended on Dec 14, 2026.** Oscar cancelled it. The Monday pool check and the monthly invoice
+> email are turned off, and Bomo (bomo.owa.studio) is offline. Its Cloudflare database `bomo` was kept,
+> so it can be restored with `cd bomo && npm run deploy`. Nothing here runs automatically anymore.
+
 The shared dashboard for Oscar, Ben and Alf: projects, tasks, notes and one schedule.
 Live at **https://bomo.owa.studio**.
 
